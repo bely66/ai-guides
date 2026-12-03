@@ -6,5 +6,6 @@
 |---|---|---|
 | شغّل mini ChatGPT على اللابتوب من غير إنترنت | Transistor switch | [guide.pdf](offline-mini-chatgpt/guide.pdf) |
 | ARTEMIS: خلّي الـ AI agent يختبر الـ app على موبايل Android | Artemis Android agent | [guide.pdf](artemis-android-agent/guide.pdf) |
+| LAYERS: 8 طبقات عشان الـ AI بتاع شركتك ميكدبش | Nova (company AI series) | [guide.pdf](ai-product-layers/guide.pdf) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
