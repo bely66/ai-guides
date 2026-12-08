@@ -6,7 +6,7 @@
 |---|---|---|
 | شغّل mini ChatGPT على اللابتوب من غير إنترنت | Transistor switch | [guide.pdf](offline-mini-chatgpt/guide.pdf) |
 | ARTEMIS: خلّي الـ AI agent يختبر الـ app على موبايل Android | Artemis Android agent | [guide.pdf](artemis-android-agent/guide.pdf) |
-| LAYERS: 15 طبقة عشان الـ AI بتاع شركتك ميكدبش | Nova (company AI series) | [guide.pdf](ai-product-layers/guide.pdf) |
+| LAYERS: 22 طبقة عشان الـ AI بتاع شركتك ميكدبش | Nova (company AI series) | [guide.pdf](ai-product-layers/guide.pdf) |
 | PLAYBOOK: خطة YC بالعربي، 7 خطوات من الفكرة لأول موظف | YC playbook | [guide.pdf](yc-playbook/guide.pdf) |
 | SITE: الـ skill اللي بتعمل موقع لشغلك بالعربي | Same website | [الـ skill](arabic-site-skill/) |
 
