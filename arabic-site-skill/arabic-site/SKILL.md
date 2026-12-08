@@ -1,6 +1,6 @@
 ---
 name: arabic-site
-description: Build, test and publish a complete Arabic website for a small business (clinic, restaurant, shop, office, gym, training centre) from its details and photos, with WhatsApp booking. Use for "اعملي موقع", "عايز موقع لشركتي", "موقع لعيادة", "build me a website", "company website".
+description: Build and test a complete Arabic website for a small business (clinic, shop, restaurant, office) with WhatsApp booking. Use for "اعملي موقع", "موقع لشركتي", "build me a website".
 ---
 # Arabic site
 
@@ -22,7 +22,7 @@ Plain `index.html`, `style.css`, `app.js`, `img/`. `lang="ar" dir="rtl"`, phone 
 - Images under 300 kB. Buttons and links at least 44 px high.
 
 ## 4. Test, fix, repeat
-Run `python3 <this skill>/scripts/check_site.py site`. It opens the site in Chrome at 390 and 1280 px and runs 10 checks. Fix every FAIL and run again until 10/10. If it says NOT TESTED, tell the owner; never say 10/10 without a run. Then look at a phone screenshot and fix what looks wrong. Show the owner the final list.
+Run `python3 <this skill>/scripts/check_site.py site`. It opens the site in Chrome at 390 and 1280 px and runs 10 checks. Fix every FAIL and run again until 10/10. If it says NOT TESTED, tell the owner; never say 10/10 without a run. If you cannot run the script (no Chrome, no Python, or this chat has no code tool), say plainly "الفحص الآلي ما اشتغلش" and check by hand: phone width without side scroll, WhatsApp button, form message, title/description, button height 44 px, text contrast. Then look at a phone screenshot and fix what looks wrong. Show the owner the final list.
 
 ## 5. Online
 Guide the owner, one step at a time: free account at dash.cloudflare.com; Workers & Pages; create a Pages project by upload; drag `site/`; open the `.pages.dev` link and tap WhatsApp; buy a domain; add it in Custom domains; make og:image a full URL and upload again. Never ask for a password or card number. Say when they need a developer: card payments, customer accounts, stock, medical records.

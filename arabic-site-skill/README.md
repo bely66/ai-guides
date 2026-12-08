@@ -10,7 +10,7 @@
 
 1. افتح [claude.ai](https://claude.ai) من الكمبيوتر، واعمل حساب.
 2. من الإعدادات، شغّل **Code execution and file creation**.
-3. افتح **Skills**، واختار **Upload skill**، وارفع ملف `arabic-site.zip`.
+3. افتح **Customize**، وبعدها **Skills**، واضغط **+**، واختار **Create skill**، وبعدها **Upload a skill**، وارفع ملف `arabic-site.zip`.
 4. شغّل الـ skill من نفس الصفحة.
 
 لو الأسامي اتغيرت عندك، دي [الخطوات من Claude نفسه](https://support.claude.com/en/articles/12512180).
