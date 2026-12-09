@@ -9,5 +9,6 @@
 | LAYERS: 15 طبقة عشان الـ AI بتاع شركتك ميكدبش | Nova (company AI series) | [guide.pdf](ai-product-layers/guide.pdf) |
 | PLAYBOOK: خطة YC بالعربي، 7 خطوات من الفكرة لأول موظف | YC playbook | [guide.pdf](yc-playbook/guide.pdf) |
 | SITE: الـ skill اللي بتعمل موقع لشغلك بالعربي | Same website | [الـ skill](arabic-site-skill/) |
+| ONCE: الـ plugin اللي بيخلّي Claude Code ميسألكش نفس السؤال مرتين | Once plugin | [الجايد](once-plugin/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
