@@ -10,5 +10,6 @@
 | PLAYBOOK: خطة YC بالعربي، 7 خطوات من الفكرة لأول موظف | YC playbook | [guide.pdf](yc-playbook/guide.pdf) |
 | SITE: الـ skill اللي بتعمل موقع لشغلك بالعربي | Same website | [الـ skill](arabic-site-skill/) |
 | ONCE: الـ plugin اللي بيخلّي Claude Code ميسألكش نفس السؤال مرتين | Once plugin | [الجايد](once-plugin/) |
+| DESIGN: الـ skill اللي بتنسخ ديزاين أي ويبسايت بالعربي | Copy any website | [الـ skill](copy-website-design/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
