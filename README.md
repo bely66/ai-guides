@@ -11,5 +11,6 @@
 | SITE: الـ skill اللي بتعمل موقع لشغلك بالعربي | Same website | [الـ skill](arabic-site-skill/) |
 | ONCE: الـ plugin اللي بيخلّي Claude Code ميسألكش نفس السؤال مرتين | Once plugin | [الجايد](once-plugin/) |
 | DESIGN: الـ skill اللي بتنسخ ديزاين أي ويبسايت بالعربي | Copy any website | [الـ skill](copy-website-design/) |
+| TOOLS: 60 أداة تخلّي Claude فريق شغل كامل | 100 Claude tools | [الجايد](claude-60-tools/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
