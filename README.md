@@ -11,7 +11,7 @@
 | SITE: الـ skill اللي بتعمل موقع لشغلك بالعربي | Same website | [الـ skill](arabic-site-skill/) |
 | ONCE: الـ plugin اللي بيخلّي Claude Code ميسألكش نفس السؤال مرتين | Once plugin | [الجايد](once-plugin/) |
 | DESIGN: الـ skill اللي بتنسخ ديزاين أي ويبسايت بالعربي | Copy any website | [الـ skill](copy-website-design/) |
-| TOOLS: 60 أداة تخلّي Claude فريق شغل كامل | 100 Claude tools | [الجايد](claude-60-tools/) |
+| TOOLS: أكتر من 100 حاجة تخلّي Claude فريق شغل كامل | 100 Claude tools | [الجايد](claude-60-tools/) |
 | HACK: 6 ثغرات في الـ chatbot بتاع شركتك، وإزاي تقفلها | Nova part 4 (company AI series) | [guide.pdf](chatbot-security/guide.pdf) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
