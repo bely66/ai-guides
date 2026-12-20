@@ -13,5 +13,6 @@
 | DESIGN: الـ skill اللي بتنسخ ديزاين أي ويبسايت بالعربي | Copy any website | [الـ skill](copy-website-design/) |
 | TOOLS: أكتر من 100 حاجة تخلّي Claude فريق شغل كامل | 100 Claude tools | [الجايد](claude-60-tools/) |
 | HACK: 6 ثغرات في الـ chatbot بتاع شركتك، وإزاي تقفلها | Nova part 4 (company AI series) | [guide.pdf](chatbot-security/guide.pdf) |
+| SKILLS: 5 skills ببلاش لـ Claude قبل ما تنزّل الريل الجاي | Five free Claude skills | [الجايد](five-claude-skills/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
