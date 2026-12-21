@@ -14,5 +14,6 @@
 | TOOLS: أكتر من 100 حاجة تخلّي Claude فريق شغل كامل | 100 Claude tools | [الجايد](claude-60-tools/) |
 | HACK: 6 ثغرات في الـ chatbot بتاع شركتك، وإزاي تقفلها | Nova part 4 (company AI series) | [guide.pdf](chatbot-security/guide.pdf) |
 | SKILLS: 5 skills ببلاش لـ Claude قبل ما تنزّل الريل الجاي | Five free Claude skills | [الجايد](five-claude-skills/) |
+| API: حوّل أي موقع لـ API ببلاش بـ Reverse API Engineer | Any website to API | [guide.pdf](reverse-api-engineer/guide.pdf) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
