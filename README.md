@@ -15,5 +15,7 @@
 | HACK: 6 ثغرات في الـ chatbot بتاع شركتك، وإزاي تقفلها | Nova part 4 (company AI series) | [guide.pdf](chatbot-security/guide.pdf) |
 | SKILLS: 5 skills ببلاش لـ Claude قبل ما تنزّل الريل الجاي | Five free Claude skills | [الجايد](five-claude-skills/) |
 | API: حوّل أي موقع لـ API ببلاش بـ Reverse API Engineer | Any website to API | [guide.pdf](reverse-api-engineer/guide.pdf) |
+| GITHUB: غيّر كلمة في لينك GitHub، والمشروع كله يبان قدامك | GitHub link secret | [الجايد](github-link-secret/) |
+| ANIMATE: 4 أدوات مجانية تخلّي Claude يعمل ريل متحرك | Claude makes reels | [الجايد](claude-animated-reels/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
