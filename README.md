@@ -23,5 +23,6 @@
 | CODE: 60 أمر واختصار لـ Claude Code | 60 Claude Code commands | [الجايد](claude-code-60/) |
 | PROMPT: 40 prompt جاهز لـ Claude | 40 ready prompts | [الجايد](ready-prompts-40/) |
 | APPS: 48 app توصّلهم بـ Claude | 48 apps for Claude | [الجايد](connect-claude-48/) |
+| REPO: 48 repo ببلاش لأي حد بيبني بالـ AI | 48 AI repos | [الجايد](ai-repos-48/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
