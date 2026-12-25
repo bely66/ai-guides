@@ -22,5 +22,6 @@
 | FREE: 60 برنامج ببلاش بدل اللي بتدفع فيهم | 60 free apps | [الجايد](free-apps-60/) |
 | CODE: 60 أمر واختصار لـ Claude Code | 60 Claude Code commands | [الجايد](claude-code-60/) |
 | PROMPT: 40 prompt جاهز لـ Claude | 40 ready prompts | [الجايد](ready-prompts-40/) |
+| APPS: 48 app توصّلهم بـ Claude | 48 apps for Claude | [الجايد](connect-claude-48/) |
 
 تابعني عشان تفهم الـ AI ببساطة 👈 [@mnabilai66](https://www.instagram.com/mnabilai66)
